@@ -1,0 +1,1 @@
+<a href="{{ $href() }}" {{ $attributes->merge(['class' => 'anpay-button', 'rel' => 'noopener']) }}>{{ $slot->isEmpty() ? 'Pay securely' : $slot }}@if($session) <span class="anpay-amount">{{ $session->formattedAmount() }}</span>@endif</a>
