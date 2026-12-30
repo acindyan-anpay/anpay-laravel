@@ -13,11 +13,11 @@
         "sri lanka",
         "webhooks"
     ],
-    "homepage": "https://github.com/acindyan/anpay-laravel",
+    "homepage": "https://github.com/acindyan-anpay/laravel",
     "support": {
-        "issues": "https://github.com/acindyan/anpay-laravel/issues",
-        "source": "https://github.com/acindyan/anpay-laravel",
-        "security": "https://github.com/acindyan/anpay-laravel/security"
+        "issues": "https://github.com/acindyan-anpay/laravel/issues",
+        "source": "https://github.com/acindyan-anpay/laravel",
+        "security": "https://github.com/acindyan-anpay/laravel/security"
     },
     "require": {
         "php": "^8.2",
