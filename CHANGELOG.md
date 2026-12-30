@@ -13,4 +13,4 @@ First public release.
 - `Anpay::fake()` for tests.
 - Laravel 11 and 12.
 
-[0.1.0]: https://github.com/acindyan-anpay/laravel/releases/tag/v0.1.0
+[0.1.0]: https://github.com/acindyan-anpay/anpay-laravel/releases/tag/v0.1.0
