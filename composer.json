@@ -2,7 +2,23 @@
     "name": "acindyan/anpay-laravel",
     "description": "anpay for Laravel: checkout, signed webhooks as events, a test fake.",
     "type": "library",
-    "license": "proprietary",
+    "license": "MIT",
+    "keywords": [
+        "anpay",
+        "laravel",
+        "payments",
+        "checkout",
+        "payhere",
+        "onepay",
+        "sri lanka",
+        "webhooks"
+    ],
+    "homepage": "https://github.com/acindyan/anpay-laravel",
+    "support": {
+        "issues": "https://github.com/acindyan/anpay-laravel/issues",
+        "source": "https://github.com/acindyan/anpay-laravel",
+        "security": "https://github.com/acindyan/anpay-laravel/security"
+    },
     "require": {
         "php": "^8.2",
         "acindyan/anpay-php": "^0.1",
@@ -18,8 +34,12 @@
     },
     "extra": {
         "laravel": {
-            "providers": ["Acindyan\\Anpay\\Laravel\\AnpayServiceProvider"],
-            "aliases": {"Anpay": "Acindyan\\Anpay\\Laravel\\Facades\\Anpay"}
+            "providers": [
+                "Acindyan\\Anpay\\Laravel\\AnpayServiceProvider"
+            ],
+            "aliases": {
+                "Anpay": "Acindyan\\Anpay\\Laravel\\Facades\\Anpay"
+            }
         }
     },
     "minimum-stability": "stable"
