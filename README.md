@@ -1,6 +1,6 @@
 # acindyan/anpay-laravel
 
-anpay for Laravel 11 and 12. It is built on [acindyan/anpay-php](../php/README.md).
+anpay for Laravel 11 and 12. It is built on [acindyan/anpay-php](https://github.com/acindyan-anpay/anpay-php).
 
 ```bash
 composer require acindyan/anpay-laravel
